@@ -1,0 +1,17 @@
+.browser-profile/
+.playwright-mcp/
+
+# Local LinkedIn runtime state. Use scripts/init-state.sh to create fresh files.
+.opencode/skills/linkedin-growth/state/*
+!.opencode/skills/linkedin-growth/state/.gitkeep
+
+# Local browser/agent captures.
+notifications.md
+profile-*.md
+post-*.md
+search-results-*.md
+
+# Dependencies and local logs.
+node_modules/
+.opencode/node_modules/
+*.log
